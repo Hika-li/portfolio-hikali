@@ -29,12 +29,14 @@ body { font-family: "Archivo", "Zen Kaku Gothic New", sans-serif; color: var(--p
 .role::before { content: ""; width: 8px; height: 8px; background: var(--crimson); transform: rotate(45deg); flex: none; }
 .desc { margin: 5px 0 0; font-size: 12.5px; font-weight: 500; color: var(--muted); }
 .desc b { color: var(--paper); font-weight: 700; }
-.contact { position: absolute; left: 0; bottom: 0; margin: 0; padding: 0; list-style: none; display: flex; gap: 18px; font: 600 12.5px "Archivo"; }
-.contact li { display: flex; align-items: center; gap: 7px; }
+.contact { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 0; list-style: none; display: flex; align-items: baseline; gap: 13px; font: 600 12.5px "Archivo"; }
+.contact li { display: flex; align-items: baseline; gap: 7px; white-space: nowrap; flex: none; }
+.contact li::before { align-self: center; }
 .contact li::before { content: ""; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); flex: none; }
 .mark { position: absolute; right: 0; top: 0; width: 64px; height: 64px; }
 .hanko { position: absolute; right: 78px; top: 4px; font-family: "Zen Kaku Gothic New", "Yu Gothic", sans-serif; font-weight: 700; color: var(--crimson-light); border: 2.5px solid var(--crimson); border-radius: 5px; padding: 4px 3px; font-size: 13px; line-height: 1.08; text-align: center; transform: rotate(5deg); background: rgba(198, 42, 67, .12); }
-.tokyo { position: absolute; right: 0; bottom: 0; font: 700 11.5px "Archivo"; color: #b9f5cf; padding: 4px 12px 4px 11px; background: linear-gradient(105deg, #6fd99a 0 6px, rgba(111, 217, 154, .12) 6px); clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
+.contact li.tokyo::before { display: none; }
+.contact li.tokyo { margin-left: auto; font: 700 12.5px "Archivo"; color: #b9f5cf; padding: 4px 12px 4px 11px; background: linear-gradient(105deg, #6fd99a 0 6px, rgba(111, 217, 154, .12) 6px); clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
 </style>
 </head>
 <body>
@@ -46,8 +48,7 @@ body { font-family: "Archivo", "Zen Kaku Gothic New", sans-serif; color: var(--p
     <h1 class="name">Sabri Mohamadi<span class="aka"><span>aka</span>Hikali</span></h1>
     <p class="role">Producer · Game Designer</p>
     <p class="desc">Ex-Global Associate Producer, <b>Little Nightmares</b> · Bandai Namco Entertainment Europe</p>
-    <ul class="contact"><li>+81 70-9163-3522</li><li>sabri-mohamadi.fr</li><li>LinkedIn: Sabri Mohamadi</li></ul>
-    <div class="tokyo">Based in Tokyo</div>
+    <ul class="contact"><li>+81 70-9163-3522</li><li>sabri-mohamadi.fr</li><li>LinkedIn: Sabri Mohamadi</li><li class="tokyo">Based in Tokyo</li></ul>
   </div>
 </div>
 </body>
