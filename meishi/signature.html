@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Email signature banner</title>
+<style>
+/* Email signature banner, same art direction as the meishi. Rendered at 2x to 1200 x 300 px. */
+@font-face { font-family: "Archivo"; src: url(../cv/fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: "Baloo 2"; src: url(../cv/fonts/baloo-2-latin-wght-normal.woff2) format("woff2-variations"); font-weight: 400 800; }
+:root { --ink: #0b1430; --paper: #f3eee5; --muted: #ccd5ea; --gold: #e9b949; --crimson: #c62a43; --crimson-light: #ff8193; --band: #070d22; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; }
+body { font-family: "Archivo", "Zen Kaku Gothic New", sans-serif; color: var(--paper); }
+.sig {
+  position: relative; width: 600px; height: 150px; overflow: hidden; border-radius: 10px;
+  background-color: var(--ink);
+  background-image:
+    radial-gradient(260px 150px at 96% -20%, rgba(198, 42, 67, .34), transparent 70%),
+    radial-gradient(220px 170px at -6% 90%, rgba(43, 127, 232, .2), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.2'%3E%3Cpath d='M48 0L96 48L48 96L0 48Z'/%3E%3Cpath d='M48 22L74 48L48 74L22 48Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.zig { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: var(--band); }
+.zig::before { content: ""; position: absolute; left: 0; right: 0; top: -9px; height: 9px; background: conic-gradient(from 135deg at 50% 0, var(--band) 90deg, transparent 0) 0 0 / 18px 9px repeat-x; }
+.safe { position: absolute; inset: 20px 24px 26px 26px; }
+.name { margin: 0; font-weight: 900; font-stretch: 125%; text-transform: uppercase; font-size: 27px; line-height: .95; letter-spacing: -.01em; }
+.aka { font: 800 17px "Baloo 2"; color: var(--gold); margin-left: 10px; letter-spacing: 0; text-transform: none; }
+.aka span { color: var(--muted); font-weight: 500; margin-right: .3em; }
+.role { margin: 10px 0 0; font: 800 12.5px "Archivo"; font-stretch: 105%; letter-spacing: .09em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+.role::before { content: ""; width: 8px; height: 8px; background: var(--crimson); transform: rotate(45deg); flex: none; }
+.desc { margin: 5px 0 0; font-size: 12.5px; font-weight: 500; color: var(--muted); }
+.desc b { color: var(--paper); font-weight: 700; }
+.contact { position: absolute; left: 0; bottom: 0; margin: 0; padding: 0; list-style: none; display: flex; gap: 18px; font: 600 12.5px "Archivo"; }
+.contact li { display: flex; align-items: center; gap: 7px; }
+.contact li::before { content: ""; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); flex: none; }
+.mark { position: absolute; right: 0; top: 0; width: 64px; height: 64px; }
+.hanko { position: absolute; right: 78px; top: 4px; font-family: "Zen Kaku Gothic New", "Yu Gothic", sans-serif; font-weight: 700; color: var(--crimson-light); border: 2.5px solid var(--crimson); border-radius: 5px; padding: 4px 3px; font-size: 13px; line-height: 1.08; text-align: center; transform: rotate(5deg); background: rgba(198, 42, 67, .12); }
+.tokyo { position: absolute; right: 0; bottom: 0; font: 700 11.5px "Archivo"; color: #b9f5cf; padding: 4px 12px 4px 11px; background: linear-gradient(105deg, #6fd99a 0 6px, rgba(111, 217, 154, .12) 6px); clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
+</style>
+</head>
+<body>
+<div class="sig">
+  <div class="zig"></div>
+  <div class="safe">
+    <img class="mark" src="../docs/assets/brand/hikalith-mark.png" alt="">
+    <div class="hanko">サ<br>ブ<br>リ</div>
+    <h1 class="name">Sabri Mohamadi<span class="aka"><span>aka</span>Hikali</span></h1>
+    <p class="role">Producer · Game Designer</p>
+    <p class="desc">Ex-Global Associate Producer, <b>Little Nightmares</b> · Bandai Namco Entertainment Europe</p>
+    <ul class="contact"><li>+81 70-9163-3522</li><li>sabri-mohamadi.fr</li><li>LinkedIn: Sabri Mohamadi</li></ul>
+    <div class="tokyo">Based in Tokyo</div>
+  </div>
+</div>
+</body>
+</html>
