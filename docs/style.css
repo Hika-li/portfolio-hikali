@@ -136,7 +136,7 @@ html[lang="ja"] .chips li { font-family: var(--jp); letter-spacing: .04em; text-
 }
 html[lang="ja"] .btn { font-family: var(--jp); }
 .btn:hover { transform: translateY(-2px); filter: brightness(1.12); }
-.btn-primary { --f1: #e0475e; --f2: #a81f37; }
+.btn-primary { --f1: #cf3950; --f2: #a81f37; }
 .btn-ghost { --f1: transparent; --f2: transparent; clip-path: none; padding-left: 8px; padding-right: 8px; color: var(--muted); }
 .btn-ghost::after { content: ""; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); margin-left: 4px; transition: transform .2s; }
 .btn-ghost:hover { color: #fff; filter: none; }
