@@ -10,7 +10,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{URL}}">
 <meta property="og:locale" content="{{LOCALE}}">
-<meta property="og:image" content="https://www.sabri-mohamadi.fr/assets/og.jpg">
+<meta property="og:site_name" content="Sabri Mohamadi">
+<meta property="og:image" content="{{OG}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{TITLE}}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{URL}}">
 {{HREFLANG}}
@@ -19,9 +23,7 @@
 <meta name="theme-color" content="#0b1430">
 <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Sabri Mohamadi","alternateName":"サブリ・モハマディ","jobTitle":"Producer & Game Designer","address":{"@type":"PostalAddress","addressLocality":"Tokyo","addressCountry":"JP"},"email":"mailto:sabri.mohamadi@outlook.fr","url":"https://www.sabri-mohamadi.fr/","sameAs":["https://www.linkedin.com/in/sabri-mohamadi-4910741a1/","https://hikalight.itch.io/","https://www.youtube.com/@IamHika"],"knowsLanguage":["fr","en","ja"],"knowsAbout":["Game production","Project management","Game design","Game accessibility","Unity","Unreal Engine"]}
-</script>
+{{JSONLD}}
 </head>
 <body>
 <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="laurel-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset="1" stop-color="#c8932c"/></linearGradient><symbol id="laurel" viewBox="0 0 22 54"><g fill="url(#laurel-g)"><polyline points="17.00,51.00 15.49,48.70 14.02,46.40 12.61,44.10 11.31,41.80 10.14,39.50 9.12,37.20 8.28,34.90 7.64,32.60 7.21,30.30 7.00,28.00 7.01,25.70 7.24,23.40 7.68,21.10 8.32,18.80 9.14,16.50 10.11,14.20 11.21,11.90 12.42,9.60 13.69,7.30 15.00,5.00" fill="none" stroke="url(#laurel-g)" stroke-width="1.1" stroke-linecap="round"/><path d="M0 0C3.00 -3.20 9.00 -3.20 12.00 0C9.00 3.20 3.00 3.20 0 0Z" transform="translate(17.00 49.00) rotate(145.0)"/><path d="M0 0C2.52 -2.69 7.56 -2.69 10.08 0C7.56 2.69 2.52 2.69 0 0Z" transform="translate(18.50 45.50) rotate(-115.0)" opacity="0.85"/><path d="M0 0C2.83 -3.01 8.47 -3.01 11.30 0C8.47 3.01 2.83 3.01 0 0Z" transform="translate(12.17 41.67) rotate(139.2)"/><path d="M0 0C2.37 -2.53 7.12 -2.53 9.49 0C7.12 2.53 2.37 2.53 0 0Z" transform="translate(13.67 38.17) rotate(-105.8)" opacity="0.85"/><path d="M0 0C2.65 -2.83 7.95 -2.83 10.60 0C7.95 2.83 2.65 2.83 0 0Z" transform="translate(8.54 34.33) rotate(133.3)"/><path d="M0 0C2.23 -2.37 6.68 -2.37 8.90 0C6.68 2.37 2.23 2.37 0 0Z" transform="translate(10.04 30.83) rotate(-96.7)" opacity="0.85"/><path d="M0 0C2.47 -2.64 7.42 -2.64 9.90 0C7.42 2.64 2.47 2.64 0 0Z" transform="translate(7.00 27.00) rotate(127.5)"/><path d="M0 0C2.08 -2.22 6.24 -2.22 8.32 0C6.24 2.22 2.08 2.22 0 0Z" transform="translate(8.50 23.50) rotate(-87.5)" opacity="0.85"/><path d="M0 0C2.30 -2.45 6.90 -2.45 9.20 0C6.90 2.45 2.30 2.45 0 0Z" transform="translate(7.87 19.67) rotate(121.7)"/><path d="M0 0C1.93 -2.06 5.80 -2.06 7.73 0C5.80 2.06 1.93 2.06 0 0Z" transform="translate(9.37 16.17) rotate(-78.3)" opacity="0.85"/><path d="M0 0C2.12 -2.27 6.37 -2.27 8.50 0C6.37 2.27 2.12 2.27 0 0Z" transform="translate(10.83 12.33) rotate(115.8)"/><path d="M0 0C1.78 -1.90 5.35 -1.90 7.14 0C5.35 1.90 1.78 1.90 0 0Z" transform="translate(12.33 8.83) rotate(-69.2)" opacity="0.85"/><path d="M0 0C1.95 -2.08 5.85 -2.08 7.80 0C5.85 2.08 1.95 2.08 0 0Z" transform="translate(15.00 5.00) rotate(110.0)"/></g></symbol></defs></svg>
@@ -34,13 +36,12 @@
   </a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="{{t:a11y.sections}}">
-    <a href="#shipped" data-i18n="nav.shipped">Shipped</a>
-    <a href="#craft" data-i18n="nav.skills">Skills</a>
-    <a href="#career" data-i18n="nav.career">Career</a>
-    <a href="#projects" data-i18n="nav.projects">Projects</a>
-    <a href="#hikali">Hikali</a>
-    <a href="#japan" data-i18n="nav.japan">Japan</a>
-    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    <a href="#shipped" data-i18n="nav.shipped">x</a>
+    <a href="project-management.html" data-i18n="nav.pm">x</a>
+    <a href="game-design.html" data-i18n="nav.gd">x</a>
+    <a href="#career" data-i18n="nav.career">x</a>
+    <a href="#japan" data-i18n="nav.japan">x</a>
+    <a class="nav-cta" href="contact.html" data-i18n="nav.contact">x</a>
   </nav>
   <nav class="lang" aria-label="{{t:a11y.lang}}">{{LANGLINKS}}</nav>
 </header>
@@ -55,6 +56,7 @@
         <p class="kana-inline" lang="ja" aria-hidden="true">サブリ・モハマディ</p>
         <h1 class="name">Sabri<br>Mohamadi</h1>
         <p class="aka"><span>aka</span> Hikali</p>
+        <p class="hero-tag" data-i18n="hero.tag">x</p>
         <ul class="roles">
           <li><b data-i18n="role.bn">Global Associate Producer</b><span data-i18n="role.bn.at">Bandai Namco Entertainment Europe · 2023 – 2025</span></li>
           <li><b data-i18n="role.free">Freelance Producer &amp; Game Designer</b><span data-i18n="role.free.at">Hikalith · since 2025</span></li>
@@ -198,15 +200,16 @@
         <h3 data-i18n="a11y.t">Accessibility</h3>
       </div>
       <div class="spot-body">
-        <p data-i18n="a11y.p1">At Bandai Namco Europe I was on the accessibility task force that worked on the publisher's accessibility strategy. I studied what the industry does best, from The Last of Us Part II to Tekken 8, mapped the options players need, and wrote the team's must-have accessibility document.</p>
-        <p data-i18n="a11y.p2">On Little Nightmares I turned an accessibility audit into a prioritised backlog that the team shipped. Today I bring the same approach to the studios I advise and to my students.</p>
-        <ol class="spot-steps">
-          <li><b data-i18n="a11y.s1.t">Benchmark</b><span data-i18n="a11y.s1">Case studies from The Last of Us Part II and Tekken 8 to every Little Nightmares game, VR included.</span></li>
-          <li><b data-i18n="a11y.s2.t">Must-haves</b><span data-i18n="a11y.s2">The team's baseline of accessibility features, sorted by player need.</span></li>
-          <li><b data-i18n="a11y.s3.t">Shipped</b><span data-i18n="a11y.s3">An audit turned into a prioritised backlog that made it into the game.</span></li>
-        </ol>
-        <ul class="pills pills-red"><li data-i18n="a11y.v">Vision</li><li data-i18n="a11y.h">Hearing</li><li data-i18n="a11y.m">Motor</li><li data-i18n="a11y.c">Cognitive</li><li data-i18n="a11y.vr">VR comfort</li></ul>
+        <p class="spot-lead" data-i18n="a11y.p1">x</p>
+        <p data-i18n="a11y.p2">x</p>
       </div>
+      <ol class="spot-steps">
+        <li><b data-i18n="a11y.s1.t">x</b><span data-i18n="a11y.s1">x</span></li>
+        <li><b data-i18n="a11y.s2.t">x</b><span data-i18n="a11y.s2">x</span></li>
+        <li><b data-i18n="a11y.s3.t">x</b><span data-i18n="a11y.s3">x</span></li>
+        <li><b data-i18n="a11y.s4.t">x</b><span data-i18n="a11y.s4">x</span></li>
+      </ol>
+      <p class="spot-go"><a class="do-go" href="game-design.html#accessibility" data-i18n="a11y.go">x</a></p>
     </div>
   </section>
 
@@ -332,19 +335,33 @@
           <span class="jam-link">itch.io ↗</span>
         </div>
       </a>
-      <a class="jam jam-small" href="https://urugash.itch.io/ghost-from-hell" target="_blank" rel="noopener">
-        <div>
-          <p class="proj-meta"><span class="tag" data-i18n="tag.school">School</span> Roguelike</p>
-          <h4>Ghost From Hell</h4>
-          <p data-i18n="proj.ghost.d">A short roguelike made as a school project.</p>
-          <span class="jam-link">itch.io ↗</span>
-        </div>
-      </a>
+    </div>
+    <p class="jam-more" data-i18n="proj.ghost.d">x</p>
+  </section>
+
+  <!-- JAPAN -->
+  <section id="japan" class="section section-japan">
+    <div class="section-head">
+      <span class="diamond" aria-hidden="true"></span>
+      <h2 data-i18n="jp.title">Working in Japan</h2>
+    </div>
+    <div class="japan">
+      <div class="japan-text">
+        <p class="japan-big" data-i18n="jp.big">For two years I was the bridge between a publisher and studios across Europe. Now I want to do that job in Tokyo, with Japanese teams.</p>
+        <p data-i18n="jp.p">I live in Tokyo and I can start right away. A permanent role would need visa sponsorship. I understand the vast majority of spoken Japanese and I'm at ease in everyday conversation. Reading and writing are catching up, with classes.</p>
+      </div>
+      <ul class="langs">
+        <li><span class="lang-name" data-i18n="lang.fr">French</span><span class="bar" style="--v:100%"></span><span class="lang-lvl" data-i18n="lang.fr.l">Native</span></li>
+        <li><span class="lang-name" data-i18n="lang.en">English</span><span class="bar" style="--v:88%"></span><span class="lang-lvl" data-i18n="lang.en.l">C1, used daily at work</span></li>
+        <li><span class="lang-name" data-i18n="lang.ja">Japanese · listening</span><span class="bar" style="--v:75%"></span><span class="lang-lvl" data-i18n="lang.ja1.l">Understands most conversations</span></li>
+        <li><span class="lang-name" data-i18n="lang.ja2">Japanese · speaking</span><span class="bar" style="--v:50%"></span><span class="lang-lvl" data-i18n="lang.ja2.l">Conversational, around B1</span></li>
+        <li><span class="lang-name" data-i18n="lang.ja3">Japanese · reading &amp; writing</span><span class="bar bar-learning" style="--v:18%"></span><span class="lang-lvl" data-i18n="lang.ja3.l">Learning, taking classes</span></li>
+      </ul>
     </div>
   </section>
 
   <!-- HIKALI -->
-  <section id="hikali" class="section">
+  <section id="hikali" class="section band">
     <div class="section-head">
       <span class="diamond" aria-hidden="true"></span>
       <h2 data-i18n="hk.title">Hikali, off the clock</h2>
@@ -374,27 +391,6 @@
     </div>
   </section>
 
-  <!-- JAPAN -->
-  <section id="japan" class="section section-japan band">
-    <div class="section-head">
-      <span class="diamond" aria-hidden="true"></span>
-      <h2 data-i18n="jp.title">Working in Japan</h2>
-    </div>
-    <div class="japan">
-      <div class="japan-text">
-        <p class="japan-big" data-i18n="jp.big">For two years I was the bridge between a publisher and studios across Europe. Now I want to do that job in Tokyo, with Japanese teams.</p>
-        <p data-i18n="jp.p">I live in Tokyo and I can start right away. A permanent role would need visa sponsorship. I understand the vast majority of spoken Japanese and I'm at ease in everyday conversation. Reading and writing are catching up, with classes.</p>
-      </div>
-      <ul class="langs">
-        <li><span class="lang-name" data-i18n="lang.fr">French</span><span class="bar" style="--v:100%"></span><span class="lang-lvl" data-i18n="lang.fr.l">Native</span></li>
-        <li><span class="lang-name" data-i18n="lang.en">English</span><span class="bar" style="--v:88%"></span><span class="lang-lvl" data-i18n="lang.en.l">C1, used daily at work</span></li>
-        <li><span class="lang-name" data-i18n="lang.ja">Japanese · listening</span><span class="bar" style="--v:75%"></span><span class="lang-lvl" data-i18n="lang.ja1.l">Understands most conversations</span></li>
-        <li><span class="lang-name" data-i18n="lang.ja2">Japanese · speaking</span><span class="bar" style="--v:50%"></span><span class="lang-lvl" data-i18n="lang.ja2.l">Conversational, around B1</span></li>
-        <li><span class="lang-name" data-i18n="lang.ja3">Japanese · reading &amp; writing</span><span class="bar bar-learning" style="--v:18%"></span><span class="lang-lvl" data-i18n="lang.ja3.l">Learning, taking classes</span></li>
-      </ul>
-    </div>
-  </section>
-
   <!-- CONTACT -->
   <section id="contact" class="section contact">
     <p class="contact-kicker" data-i18n="contact.kicker">Associate Producer · Producer · Game Designer</p>
@@ -419,6 +415,10 @@
   <span lang="ja">東京 · ゲームプロデューサー / ゲームデザイナー</span>
 </footer>
 
+<div class="dock" role="region" aria-label="{{t:dock.label}}">
+  <a class="btn" href="{{t:dock.cv.href}}" download data-i18n="dock.cv">x</a>
+  <a class="btn btn-primary" href="contact.html" data-i18n="hero.contact">x</a>
+</div>
 <script src="site.js"></script>
 </body>
 </html>

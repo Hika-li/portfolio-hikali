@@ -10,7 +10,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{URL}}">
 <meta property="og:locale" content="{{LOCALE}}">
-<meta property="og:image" content="https://www.sabri-mohamadi.fr/assets/og.jpg">
+<meta property="og:site_name" content="Sabri Mohamadi">
+<meta property="og:image" content="{{OG}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{TITLE}}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{URL}}">
 {{HREFLANG}}
@@ -19,6 +23,7 @@
 <meta name="theme-color" content="#0b1430">
 <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+{{JSONLD}}
 </head>
 <body data-page="contact">
 <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -30,13 +35,12 @@
   </a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="{{t:a11y.sections}}">
-    <a href="index.html#shipped" data-i18n="nav.shipped">Shipped</a>
-    <a href="index.html#craft" data-i18n="nav.skills">Skills</a>
-    <a href="index.html#career" data-i18n="nav.career">Career</a>
-    <a href="index.html#projects" data-i18n="nav.projects">Projects</a>
-    <a href="index.html#hikali">Hikali</a>
-    <a href="index.html#japan" data-i18n="nav.japan">Japan</a>
-    <a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
+    <a href="index.html#shipped" data-i18n="nav.shipped">x</a>
+    <a href="project-management.html" data-i18n="nav.pm">x</a>
+    <a href="game-design.html" data-i18n="nav.gd">x</a>
+    <a href="index.html#career" data-i18n="nav.career">x</a>
+    <a href="index.html#japan" data-i18n="nav.japan">x</a>
+    <a class="nav-cta" href="contact.html" aria-current="page" data-i18n="nav.contact">x</a>
   </nav>
   <nav class="lang" aria-label="{{t:a11y.lang}}">{{LANGLINKS}}</nav>
 </header>

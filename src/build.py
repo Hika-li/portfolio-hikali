@@ -10,6 +10,7 @@ import hashlib
 import html
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,6 +51,48 @@ def relink(s, prefix):
     return re.sub(r'\b(src|href)="([^"]*)"', fix, s)
 
 
+SAME_AS = [
+    "https://www.linkedin.com/in/sabri-mohamadi-4910741a1/",
+    "https://hikalight.itch.io/",
+    "https://www.youtube.com/@IamHika",
+]
+
+OG = {"index.html": "home", "contact.html": "home", "project-management.html": "pm", "game-design.html": "gd"}
+
+
+def jsonld(page, lang):
+    """Structured data for search engines. Only public facts already on the page."""
+    meta, kind, url = data["meta"][lang], META[page], page_url(lang, page)
+    person = {
+        "@type": "Person",
+        "@id": SITE + "/#sabri",
+        "name": "Sabri Mohamadi",
+        "alternateName": ["サブリ・モハマディ", "Hikali"],
+        "jobTitle": ["Producer", "Project Manager", "Game Designer"],
+        "url": SITE + "/",
+        "email": "mailto:sabri.mohamadi@outlook.fr",
+        "address": {"@type": "PostalAddress", "addressLocality": "Tokyo", "addressCountry": "JP"},
+        "knowsLanguage": ["fr", "en", "ja"],
+        "knowsAbout": ["Video game production", "Project management", "Game design", "Game accessibility",
+                       "Playtesting", "Jira", "Confluence", "Unity", "Unreal Engine", "Little Nightmares"],
+        "alumniOf": [
+            {"@type": "CollegeOrUniversity", "name": "Ynov Campus Lyon"},
+            {"@type": "CollegeOrUniversity", "name": "Université Clermont Auvergne"},
+        ],
+        "sameAs": SAME_AS,
+    }
+    node = {
+        "@context": "https://schema.org",
+        "@type": {"index.html": "ProfilePage", "contact.html": "ContactPage"}.get(page, "ProfilePage"),
+        "url": url,
+        "name": meta[kind + "title"],
+        "description": meta[kind + "desc"],
+        "inLanguage": lang,
+        "mainEntity": person,
+    }
+    return '<script type="application/ld+json">' + json.dumps(node, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
+
+
 def render(page, lang):
     s = (SRC / page).read_text(encoding="utf-8")
     t, meta = data[lang], data["meta"][lang]
@@ -79,10 +122,14 @@ def render(page, lang):
         .replace("{{LOCALE}}", meta["locale"])
         .replace("{{HREFLANG}}", hreflang)
         .replace("{{LANGLINKS}}", langlinks)
+        .replace("{{OG}}", f"{SITE}/assets/og/{OG[page]}-{lang}.jpg")
+        .replace("{{JSONLD}}", jsonld(page, lang))
     )
     # version in the URL, so a new style sheet is never served from an old cache
     css = hashlib.md5((OUT / "style.css").read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
     s = s.replace('style.css"', f'style.css?v={css}"')
+    js = hashlib.md5((OUT / "site.js").read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
+    s = s.replace('site.js"', f'site.js?v={js}"')
     s = s.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     s = relink(s, "../" if LANGS[lang] else "")
     assert "{{" not in s, f"unfilled placeholder in {lang}/{page}"
@@ -102,7 +149,7 @@ for page in PAGES:
         f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(l, page)}"/>' for l in LANGS
     )
     for lang in LANGS:
-        urls.append(f"  <url>\n    <loc>{page_url(lang, page)}</loc>{alts}\n  </url>")
+        urls.append(f"  <url>\n    <loc>{page_url(lang, page)}</loc>\n    <lastmod>{date.today()}</lastmod>{alts}\n  </url>")
 (OUT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
