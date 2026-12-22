@@ -15,11 +15,11 @@ html, body { margin: 0; background: #fff; }
 body { font-family: "Archivo", "Zen Kaku Gothic New", sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.42; }
 a { color: inherit; text-decoration: none; }
 b { font-weight: 700; color: var(--navy); }
-header { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: start; padding-bottom: 4mm; border-bottom: .6mm solid var(--navy); margin-bottom: 4.5mm; }
+header { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: start; row-gap: 1.2mm; padding-bottom: 4mm; border-bottom: .6mm solid var(--navy); margin-bottom: 4.5mm; }
 h1 { margin: 0; font-weight: 900; font-stretch: 122%; text-transform: uppercase; font-size: 24pt; line-height: 1; letter-spacing: -.01em; color: var(--navy); }
 .kana { margin: 1.4mm 0 0; font-family: "Zen Kaku Gothic New"; font-weight: 700; font-size: 9.6pt; color: var(--muted); }
 .role { margin: 1.6mm 0 0; font-weight: 800; font-stretch: 106%; font-size: 12pt; color: var(--gem); }
-.contact { margin: 2mm 0 0; font-size: 9.2pt; line-height: 1.5; }
+.contact { grid-column: 1 / -1; margin: 0; font-size: 9.2pt; line-height: 1.5; }
 .marks { display: flex; gap: 2.5mm; align-items: center; }
 .marks img { display: block; height: 17mm; width: auto; }
 h2 { margin: 5mm 0 2mm; font-weight: 900; font-stretch: 114%; font-size: 11.4pt; text-transform: uppercase; letter-spacing: .03em; color: var(--navy); line-height: 1.1; padding-bottom: 1.2mm; border-bottom: .25mm solid var(--line); break-after: avoid; }
@@ -44,7 +44,6 @@ li::marker { color: var(--gem); }
 .compact header { padding-bottom: 3mm; margin-bottom: 3.4mm; }
 .compact h1 { font-size: 22pt; }
 .compact .role { margin-top: 1.2mm; }
-.compact .contact { margin-top: 1.2mm; }
 .compact h2 { margin: 2.7mm 0 1.2mm; font-size: 10.6pt; padding-bottom: .9mm; }
 .compact h3 { font-size: 9.9pt; }
 .compact .when { margin: 0; font-size: 8.6pt; }
@@ -66,9 +65,9 @@ li::marker { color: var(--gem); }
 <h1>Sabri Mohamadi</h1>
 <p class="kana" lang="ja">サブリ・モハマディ</p>
 <p class="role">Producer · Game Designer</p>
-<p class="contact">Tokyo, Japan · Available now · Open to relocation in Japan · +81 70-9163-3522<br><a href="mailto:sabri.mohamadi@outlook.fr">sabri.mohamadi@outlook.fr</a> · <a href="https://www.sabri-mohamadi.fr/">sabri-mohamadi.fr</a> · <a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/">linkedin.com/in/sabri-mohamadi-4910741a1</a></p>
 </div>
 <div class="marks"><img src="hanko.png" alt=""><img src="../docs/assets/brand/hikalith-mark.png" alt=""></div>
+<p class="contact">Tokyo, Japan · Available now · Open to relocation in Japan · +81 70-9163-3522<br><a href="mailto:sabri.mohamadi@outlook.fr">sabri.mohamadi@outlook.fr</a> · <a href="https://www.sabri-mohamadi.fr/">sabri-mohamadi.fr</a> · <a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/">linkedin.com/in/sabri-mohamadi-4910741a1</a></p>
 </header>
 <section><h2>Profile</h2><p>Producer and Game Designer based in Tokyo. From 2023 to 2025 I was <b>Global Associate Producer on Little Nightmares at Bandai Namco Entertainment Europe</b>, in the core team behind the franchise's worldwide strategy, and helped ship three games across console, PC, VR and mobile. I trained as a programmer, and I still code and prototype my own games.</p></section>
 <section><h2>Shipped titles</h2><div class="games">
