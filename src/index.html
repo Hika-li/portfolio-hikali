@@ -35,6 +35,7 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="{{t:a11y.sections}}">
     <a href="#shipped" data-i18n="nav.shipped">Shipped</a>
+    <a href="#craft" data-i18n="nav.skills">Skills</a>
     <a href="#career" data-i18n="nav.career">Career</a>
     <a href="#projects" data-i18n="nav.projects">Projects</a>
     <a href="#hikali">Hikali</a>
@@ -75,7 +76,7 @@
           <li data-i18n="hero.chip4">Open to remote or relocation</li>
           <li data-i18n="hero.chip3">FR · EN · 日本語</li>
         </ul>
-        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Project management profile</a></p>
+        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Project management profile</a><a href="game-design.html" data-i18n="hero.gd">Game design profile</a></p>
       </div>
       <aside class="hero-side" aria-hidden="true" lang="ja">
         <div class="kana">サブリ・モハマディ</div>
@@ -155,31 +156,41 @@
       <span class="diamond" aria-hidden="true"></span>
       <h2 data-i18n="craft.title">What I bring</h2>
     </div>
-    <div class="craft">
-      <article>
+    <div class="dos">
+      <article class="do do-pm">
         <span class="craft-num"><span>01</span></span>
-        <h3 data-i18n="craft.p.t">Production</h3>
-        <p data-i18n="craft.p.d">I hold schedules, see risks coming, make the call on scope and keep external studios moving. At Bandai Namco I rebuilt our entire project tracking on Jira, Confluence and SharePoint, and automated a report that used to cost a full day every week.</p>
-        <ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li><li>Perforce</li><li>Agile</li></ul>
+        <h3 data-i18n="craft.p.t">x</h3>
+        <p data-i18n="craft.p.d">x</p>
+        <ul class="do-list"><li data-i18n="craft.p.l1">x</li><li data-i18n="craft.p.l2">x</li><li data-i18n="craft.p.l3">x</li><li data-i18n="craft.p.l4">x</li><li data-i18n="craft.p.l5">x</li></ul>
+        <a class="do-go" href="project-management.html" data-i18n="craft.p.go">x</a>
       </article>
-      <article>
+      <article class="do do-gd">
         <span class="craft-num"><span>02</span></span>
-        <h3 data-i18n="craft.d.t">Game design</h3>
-        <p data-i18n="craft.d.d">I prototype fast and work on mechanics and on how the game feels, second by second. Accessibility is part of how I design, from the first prototype.</p>
-        <ul class="pills pills-yellow"><li data-i18n="pill.proto">Prototyping</li><li data-i18n="pill.systems">Mechanics</li><li data-i18n="pill.ux">Player experience</li><li data-i18n="pill.a11y">Accessibility</li></ul>
+        <h3 data-i18n="craft.d.t">x</h3>
+        <p data-i18n="craft.d.d">x</p>
+        <ul class="do-list"><li data-i18n="craft.d.l1">x</li><li data-i18n="craft.d.l2">x</li><li data-i18n="craft.d.l3">x</li><li data-i18n="craft.d.l4">x</li><li data-i18n="craft.d.l5">x</li></ul>
+        <a class="do-go" href="game-design.html" data-i18n="craft.d.go">x</a>
       </article>
+    </div>
+    <div class="craft craft-2">
       <article>
         <span class="craft-num"><span>03</span></span>
-        <h3 data-i18n="craft.t.t">Technical</h3>
-        <p data-i18n="craft.t.d">I come from code. I read specs in detail, push back on estimates and speak the same language as engineers. I also automate business processes with Microsoft 365, Power Automate and SharePoint.</p>
-        <ul class="pills pills-blue"><li>Unity · C#</li><li>Unreal · Blueprints</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Power Automate</li><li>SharePoint</li><li>Microsoft 365</li></ul>
+        <div><h3 data-i18n="craft.t.t">x</h3>
+        <p data-i18n="craft.t.d">x</p></div>
       </article>
       <article>
         <span class="craft-num"><span>04</span></span>
-        <h3 data-i18n="craft.e.t">Teaching &amp; consulting</h3>
-        <p data-i18n="craft.e.d">At Ynov Campus I teach Producing, Game Design, Level Design and programming fundamentals, from first-year Bachelor to second-year Master. I also help studios organise their production and make their games more accessible.</p>
-        <ul class="pills pills-grey"><li data-i18n="pill.mentor">Mentoring</li><li data-i18n="pill.training">Training</li><li data-i18n="pill.consulting">Consulting</li><li data-i18n="pill.process">Process design</li></ul>
+        <div><h3 data-i18n="craft.e.t">x</h3>
+        <p data-i18n="craft.e.d">x</p></div>
       </article>
+    </div>
+    <h3 class="sub-title" data-i18n="tb.title">x</h3>
+    <div class="toolbox">
+      <div class="tb-row"><h4 data-i18n="tb.pm">x</h4><ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li></ul><p data-i18n="tb.pm.w">x</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.auto">x</h4><ul class="pills pills-grey"><li>Power Automate</li><li>Microsoft 365</li><li>SharePoint</li></ul><p data-i18n="tb.auto.w">x</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.eng">x</h4><ul class="pills pills-yellow"><li>Unity · C#</li><li>Unreal Engine · Blueprints</li></ul><p data-i18n="tb.eng.w">x</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.code">x</h4><ul class="pills pills-blue"><li>C#</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Perforce</li></ul><p data-i18n="tb.code.w">x</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.met">x</h4><ul class="pills pills-grey"><li data-i18n="tb.m1">x</li><li data-i18n="tb.m2">x</li><li data-i18n="tb.m3">x</li><li data-i18n="tb.m4">x</li><li data-i18n="tb.m5">x</li><li data-i18n="tb.m6">x</li></ul><p data-i18n="tb.met.w">x</p></div>
     </div>
     <div class="spotlight">
       <div class="spot-head">
@@ -392,6 +403,7 @@
     <div class="contact-cta"><a class="btn btn-primary" href="contact.html" data-i18n="contact.cta">Send me a message</a></div>
     <ul class="contact-links">
       <li><a href="project-management.html" data-i18n="nav.pm">Project management</a></li>
+      <li><a href="game-design.html" data-i18n="nav.gd">Game design</a></li>
       <li><a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
       <li><a href="https://hikalight.itch.io/" target="_blank" rel="noopener">itch.io ↗</a></li>
       <li><a href="https://www.youtube.com/@IamHika" target="_blank" rel="noopener">YouTube ↗</a></li>

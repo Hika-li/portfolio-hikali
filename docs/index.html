@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 <meta name="theme-color" content="#0b1430">
 <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=546abb07">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Sabri Mohamadi","alternateName":"サブリ・モハマディ","jobTitle":"Producer & Game Designer","address":{"@type":"PostalAddress","addressLocality":"Tokyo","addressCountry":"JP"},"email":"mailto:sabri.mohamadi@outlook.fr","url":"https://www.sabri-mohamadi.fr/","sameAs":["https://www.linkedin.com/in/sabri-mohamadi-4910741a1/","https://hikalight.itch.io/","https://www.youtube.com/@IamHika"],"knowsLanguage":["fr","en","ja"],"knowsAbout":["Game production","Project management","Game design","Game accessibility","Unity","Unreal Engine"]}
 </script>
@@ -38,6 +38,7 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="Sections">
     <a href="#shipped" data-i18n="nav.shipped">Shipped</a>
+    <a href="#craft" data-i18n="nav.skills">Skills</a>
     <a href="#career" data-i18n="nav.career">Career</a>
     <a href="#projects" data-i18n="nav.projects">Projects</a>
     <a href="#hikali">Hikali</a>
@@ -78,7 +79,7 @@
           <li data-i18n="hero.chip4">Open to relocation in Japan</li>
           <li data-i18n="hero.chip3">FR · EN · 日本語</li>
         </ul>
-        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Hiring outside games? <b>See my project management profile</b></a></p>
+        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Hiring outside games? <b>See my project management profile</b></a><a href="game-design.html" data-i18n="hero.gd">Hiring a Game Designer? <b>See my game design profile</b></a></p>
       </div>
       <aside class="hero-side" aria-hidden="true" lang="ja">
         <div class="kana">サブリ・モハマディ</div>
@@ -158,31 +159,41 @@
       <span class="diamond" aria-hidden="true"></span>
       <h2 data-i18n="craft.title">What I bring</h2>
     </div>
-    <div class="craft">
-      <article>
+    <div class="dos">
+      <article class="do do-pm">
         <span class="craft-num"><span>01</span></span>
-        <h3 data-i18n="craft.p.t">Production</h3>
-        <p data-i18n="craft.p.d">Milestone planning, risk tracking, scope calls and day-to-day work with external developers. I build project tracking that teams keep using, in Jira, Confluence, Notion or SharePoint.</p>
-        <ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li><li>Perforce</li><li>Agile</li></ul>
+        <h3 data-i18n="craft.p.t">Production &amp; project management</h3>
+        <p data-i18n="craft.p.d">I keep a project moving between teams, external partners and countries, and everyone knows what comes next.</p>
+        <ul class="do-list"><li data-i18n="craft.p.l1">Plan milestones and track every delivery</li><li data-i18n="craft.p.l2">Work with external studios day to day</li><li data-i18n="craft.p.l3">Spot risks early and protect the scope</li><li data-i18n="craft.p.l4">Report clearly to stakeholders</li><li data-i18n="craft.p.l5">Set up tracking tools and automate reporting</li></ul>
+        <a class="do-go" href="project-management.html" data-i18n="craft.p.go">See my project management profile</a>
       </article>
-      <article>
+      <article class="do do-gd">
         <span class="craft-num"><span>02</span></span>
         <h3 data-i18n="craft.d.t">Game design</h3>
-        <p data-i18n="craft.d.d">Fast prototyping, mechanics and game feel. I also run gameplay and accessibility reviews.</p>
-        <ul class="pills pills-yellow"><li data-i18n="pill.proto">Prototyping</li><li data-i18n="pill.systems">Mechanics</li><li data-i18n="pill.ux">Player experience</li><li data-i18n="pill.a11y">Accessibility</li></ul>
+        <p data-i18n="craft.d.d">I design mechanics, prototype them in the engine, then put them in front of players.</p>
+        <ul class="do-list"><li data-i18n="craft.d.l1">Design mechanics and work on game feel</li><li data-i18n="craft.d.l2">Prototype in Unity or Unreal</li><li data-i18n="craft.d.l3">Design puzzles and levels</li><li data-i18n="craft.d.l4">Run playtests and gameplay reviews</li><li data-i18n="craft.d.l5">Plan accessibility from the first prototype</li></ul>
+        <a class="do-go" href="game-design.html" data-i18n="craft.d.go">See my game design profile</a>
       </article>
+    </div>
+    <div class="craft craft-2">
       <article>
         <span class="craft-num"><span>03</span></span>
-        <h3 data-i18n="craft.t.t">Technical</h3>
-        <p data-i18n="craft.t.d">I trained as a programmer, so I read technical specs closely, can sanity-check an estimate and talk to engineers in their own terms.</p>
-        <ul class="pills pills-blue"><li>Unity · C#</li><li>Unreal · Blueprints</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Power Automate</li><li>SharePoint</li><li>Microsoft 365</li></ul>
+        <div><h3 data-i18n="craft.t.t">Technical</h3>
+        <p data-i18n="craft.t.d">I trained as a programmer, so I read technical specs closely, can sanity-check an estimate and talk to engineers in their own terms.</p></div>
       </article>
       <article>
         <span class="craft-num"><span>04</span></span>
-        <h3 data-i18n="craft.e.t">Teaching</h3>
-        <p data-i18n="craft.e.d">Visiting Lecturer at Ynov Campus in Producing, Game Design and Level Design. I also advise small studios on Production and accessibility.</p>
-        <ul class="pills pills-grey"><li data-i18n="pill.mentor">Mentoring</li><li data-i18n="pill.training">Training</li><li data-i18n="pill.consulting">Consulting</li><li data-i18n="pill.process">Process design</li></ul>
+        <div><h3 data-i18n="craft.e.t">Teaching</h3>
+        <p data-i18n="craft.e.d">Visiting Lecturer at Ynov Campus in Producing, Game Design and Level Design. I also advise small studios on Production and accessibility.</p></div>
       </article>
+    </div>
+    <h3 class="sub-title" data-i18n="tb.title">Tools and methods</h3>
+    <div class="toolbox">
+      <div class="tb-row"><h4 data-i18n="tb.pm">Project tracking</h4><ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li></ul><p data-i18n="tb.pm.w">Used at Bandai Namco and with indie teams.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.auto">Automation &amp; office</h4><ul class="pills pills-grey"><li>Power Automate</li><li>Microsoft 365</li><li>SharePoint</li></ul><p data-i18n="tb.auto.w">Used at Inov'Xper to automate clients' processes and train their teams.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.eng">Game engines</h4><ul class="pills pills-yellow"><li>Unity · C#</li><li>Unreal Engine · Blueprints</li></ul><p data-i18n="tb.eng.w">Used on NaJiKi, MyHome? and game jams.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.code">Code &amp; versioning</h4><ul class="pills pills-blue"><li>C#</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Perforce</li></ul><p data-i18n="tb.code.w">I trained as a programmer and worked as a developer.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.met">Methods</h4><ul class="pills pills-grey"><li data-i18n="tb.m1">Agile</li><li data-i18n="tb.m2">Milestone planning</li><li data-i18n="tb.m3">Risk tracking</li><li data-i18n="tb.m4">Prioritised backlog</li><li data-i18n="tb.m5">Playtests</li><li data-i18n="tb.m6">Accessibility audits</li></ul><p data-i18n="tb.met.w">Applied in production, in freelance work and in my classes.</p></div>
     </div>
     <div class="spotlight">
       <div class="spot-head">
@@ -234,7 +245,7 @@
           <h3><span data-i18n="career.bn.role">Global Associate Producer</span> <em>· Bandai Namco Entertainment Europe</em></h3>
           <p class="tl-where" data-i18n="career.bn.where">Lyon, France · Little Nightmares franchise</p>
           <p data-i18n="career.bn.p1">Part of the core team behind the franchise's worldwide strategy. I worked on Little Nightmares III, Little Nightmares VR: Altered Echoes and the mobile port of the original in parallel, with Supermassive Games, Iconik and Playdigious, plus porting work with Engine Software. Because Bandai Namco owns the IP, I also took part in the game design meetings and decisions, with regular feedback and proposals to the studios.</p>
-          <p data-i18n="career.bn.p2">I tracked milestones and deliveries, kept QA, analytics, localisation, marketing and communications aligned, and reported progress to stakeholders and the IP holder. I rebuilt project tracking in Jira, Confluence and SharePoint, automated a weekly report that used to take a full day, and kept scope consistent across the main game, VR and mobile.</p>
+          <p data-i18n="career.bn.p2">I tracked milestones and deliveries, kept QA, analytics, localisation, marketing and communications aligned, and reported progress to stakeholders and the IP holder. I rebuilt project tracking in Jira, Confluence and SharePoint, automated the weekly report, and kept scope consistent across the main game, VR and mobile.</p>
         </div>
       </li>
       <li>
@@ -395,6 +406,7 @@
     <div class="contact-cta"><a class="btn btn-primary" href="contact.html" data-i18n="contact.cta">Send me a message</a></div>
     <ul class="contact-links">
       <li><a href="project-management.html" data-i18n="nav.pm">Project management</a></li>
+      <li><a href="game-design.html" data-i18n="nav.gd">Game design</a></li>
       <li><a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
       <li><a href="https://hikalight.itch.io/" target="_blank" rel="noopener">itch.io ↗</a></li>
       <li><a href="https://www.youtube.com/@IamHika" target="_blank" rel="noopener">YouTube ↗</a></li>

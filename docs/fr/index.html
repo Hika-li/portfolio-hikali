@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
 <meta name="theme-color" content="#0b1430">
 <link rel="preload" href="../fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=546abb07">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Sabri Mohamadi","alternateName":"サブリ・モハマディ","jobTitle":"Producer & Game Designer","address":{"@type":"PostalAddress","addressLocality":"Tokyo","addressCountry":"JP"},"email":"mailto:sabri.mohamadi@outlook.fr","url":"https://www.sabri-mohamadi.fr/","sameAs":["https://www.linkedin.com/in/sabri-mohamadi-4910741a1/","https://hikalight.itch.io/","https://www.youtube.com/@IamHika"],"knowsLanguage":["fr","en","ja"],"knowsAbout":["Game production","Project management","Game design","Game accessibility","Unity","Unreal Engine"]}
 </script>
@@ -38,6 +38,7 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="Sections">
     <a href="#shipped" data-i18n="nav.shipped">Jeux sortis</a>
+    <a href="#craft" data-i18n="nav.skills">Compétences</a>
     <a href="#career" data-i18n="nav.career">Parcours</a>
     <a href="#projects" data-i18n="nav.projects">Projets</a>
     <a href="#hikali">Hikali</a>
@@ -78,7 +79,7 @@
           <li data-i18n="hero.chip4">Mobilité partout au Japon</li>
           <li data-i18n="hero.chip3">FR · EN · 日本語</li>
         </ul>
-        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Vous recrutez hors du jeu vidéo ? <b>Voir mon profil gestion de projet</b></a></p>
+        <p class="hero-pm"><a href="project-management.html" data-i18n="hero.pm">Vous recrutez hors du jeu vidéo ? <b>Voir mon profil gestion de projet</b></a><a href="game-design.html" data-i18n="hero.gd">Vous cherchez un Game Designer ? <b>Voir mon profil game design</b></a></p>
       </div>
       <aside class="hero-side" aria-hidden="true" lang="ja">
         <div class="kana">サブリ・モハマディ</div>
@@ -158,31 +159,41 @@
       <span class="diamond" aria-hidden="true"></span>
       <h2 data-i18n="craft.title">Ce que j'apporte</h2>
     </div>
-    <div class="craft">
-      <article>
+    <div class="dos">
+      <article class="do do-pm">
         <span class="craft-num"><span>01</span></span>
-        <h3 data-i18n="craft.p.t">Production</h3>
-        <p data-i18n="craft.p.d">Planification des milestones, suivi des risques, arbitrages de scope et suivi au quotidien des studios externes. Je mets en place des outils de suivi que les équipes s'approprient vraiment, sur Jira, Confluence, Notion ou SharePoint.</p>
-        <ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li><li>Perforce</li><li>Agile</li></ul>
+        <h3 data-i18n="craft.p.t">Production &amp; gestion de projet</h3>
+        <p data-i18n="craft.p.d">Je fais avancer un projet entre équipes, partenaires externes et pays, et chacun sait ce qui vient ensuite.</p>
+        <ul class="do-list"><li data-i18n="craft.p.l1">Planifier les jalons et suivre chaque livraison</li><li data-i18n="craft.p.l2">Travailler au quotidien avec des studios externes</li><li data-i18n="craft.p.l3">Repérer les risques tôt et tenir le scope</li><li data-i18n="craft.p.l4">Rendre compte clairement aux parties prenantes</li><li data-i18n="craft.p.l5">Mettre en place le suivi et automatiser le reporting</li></ul>
+        <a class="do-go" href="project-management.html" data-i18n="craft.p.go">Voir mon profil gestion de projet</a>
       </article>
-      <article>
+      <article class="do do-gd">
         <span class="craft-num"><span>02</span></span>
         <h3 data-i18n="craft.d.t">Game design</h3>
-        <p data-i18n="craft.d.d">Prototypage rapide, mécaniques et game feel travaillés dans le détail. Reviews de gameplay et audits d'accessibilité.</p>
-        <ul class="pills pills-yellow"><li data-i18n="pill.proto">Prototypage</li><li data-i18n="pill.systems">Mécaniques</li><li data-i18n="pill.ux">Expérience joueur</li><li data-i18n="pill.a11y">Accessibilité</li></ul>
+        <p data-i18n="craft.d.d">Je conçois des mécaniques, je les prototype dans le moteur, puis je les fais tester par des joueurs.</p>
+        <ul class="do-list"><li data-i18n="craft.d.l1">Concevoir des mécaniques et travailler le game feel</li><li data-i18n="craft.d.l2">Prototyper sous Unity ou Unreal</li><li data-i18n="craft.d.l3">Concevoir des énigmes et des niveaux</li><li data-i18n="craft.d.l4">Mener des playtests et des reviews de gameplay</li><li data-i18n="craft.d.l5">Penser l'accessibilité dès le premier prototype</li></ul>
+        <a class="do-go" href="game-design.html" data-i18n="craft.d.go">Voir mon profil game design</a>
       </article>
+    </div>
+    <div class="craft craft-2">
       <article>
         <span class="craft-num"><span>03</span></span>
-        <h3 data-i18n="craft.t.t">Technique</h3>
-        <p data-i18n="craft.t.d">Je viens du code : je lis une spec dans le détail, je sais challenger une estimation et je parle le langage des équipes tech.</p>
-        <ul class="pills pills-blue"><li>Unity · C#</li><li>Unreal · Blueprints</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Power Automate</li><li>SharePoint</li><li>Microsoft 365</li></ul>
+        <div><h3 data-i18n="craft.t.t">Technique</h3>
+        <p data-i18n="craft.t.d">Je viens du code : je lis une spec dans le détail, je sais challenger une estimation et je parle le langage des équipes tech.</p></div>
       </article>
       <article>
         <span class="craft-num"><span>04</span></span>
-        <h3 data-i18n="craft.e.t">Enseignement</h3>
-        <p data-i18n="craft.e.d">Intervenant chez Ynov Campus en Producing, Game Design et Level Design. Conseil auprès de petits studios sur l'organisation de la Production et l'accessibilité.</p>
-        <ul class="pills pills-grey"><li data-i18n="pill.mentor">Mentorat</li><li data-i18n="pill.training">Formation</li><li data-i18n="pill.consulting">Consulting</li><li data-i18n="pill.process">Organisation</li></ul>
+        <div><h3 data-i18n="craft.e.t">Enseignement</h3>
+        <p data-i18n="craft.e.d">Intervenant chez Ynov Campus en Producing, Game Design et Level Design. Conseil auprès de petits studios sur l'organisation de la Production et l'accessibilité.</p></div>
       </article>
+    </div>
+    <h3 class="sub-title" data-i18n="tb.title">Outils et méthodes</h3>
+    <div class="toolbox">
+      <div class="tb-row"><h4 data-i18n="tb.pm">Suivi de projet</h4><ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li></ul><p data-i18n="tb.pm.w">Utilisés chez Bandai Namco et avec des équipes indépendantes.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.auto">Automatisation &amp; bureautique</h4><ul class="pills pills-grey"><li>Power Automate</li><li>Microsoft 365</li><li>SharePoint</li></ul><p data-i18n="tb.auto.w">Utilisés chez Inov'Xper pour automatiser les processus des clients et former leurs équipes.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.eng">Moteurs de jeu</h4><ul class="pills pills-yellow"><li>Unity · C#</li><li>Unreal Engine · Blueprints</li></ul><p data-i18n="tb.eng.w">Utilisés sur NaJiKi, MyHome? et en game jam.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.code">Code &amp; versioning</h4><ul class="pills pills-blue"><li>C#</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Perforce</li></ul><p data-i18n="tb.code.w">Formé à la programmation, puis développeur en entreprise.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.met">Méthodes</h4><ul class="pills pills-grey"><li data-i18n="tb.m1">Agile</li><li data-i18n="tb.m2">Planification de jalons</li><li data-i18n="tb.m3">Suivi des risques</li><li data-i18n="tb.m4">Backlog priorisé</li><li data-i18n="tb.m5">Playtests</li><li data-i18n="tb.m6">Audits d'accessibilité</li></ul><p data-i18n="tb.met.w">Appliquées en production, en freelance et dans mes cours.</p></div>
     </div>
     <div class="spotlight">
       <div class="spot-head">
@@ -234,7 +245,7 @@
           <h3><span data-i18n="career.bn.role">Global Associate Producer</span> <em>· Bandai Namco Entertainment Europe</em></h3>
           <p class="tl-where" data-i18n="career.bn.where">Lyon · licence Little Nightmares</p>
           <p data-i18n="career.bn.p1">Membre de la team principale qui pilotait la stratégie mondiale de la licence, j'ai travaillé sur trois projets en parallèle : Little Nightmares III, Little Nightmares VR: Altered Echoes et le portage mobile du premier épisode, en lien avec Supermassive Games, Iconik et Playdigious, ainsi qu'avec Engine Software sur le portage. Bandai Namco étant propriétaire de la licence, je participais aussi aux réunions et aux décisions de Game Design, avec des retours et des propositions réguliers aux studios.</p>
-          <p data-i18n="career.bn.p2">J'ai suivi les milestones et les livraisons, coordonné la QA, l'analytics, la localisation, le marketing et la communication, et assuré le reporting auprès des stakeholders et des ayants droit. J'ai aussi reconstruit le suivi de projet sur Jira, Confluence et SharePoint, automatisé un reporting hebdomadaire qui mobilisait une journée entière, et tenu un scope cohérent entre le jeu principal, la VR et le mobile.</p>
+          <p data-i18n="career.bn.p2">J'ai suivi les milestones et les livraisons, coordonné la QA, l'analytics, la localisation, le marketing et la communication, et assuré le reporting auprès des stakeholders et des ayants droit. J'ai aussi reconstruit le suivi de projet sur Jira, Confluence et SharePoint, automatisé le reporting hebdomadaire, et tenu un scope cohérent entre le jeu principal, la VR et le mobile.</p>
         </div>
       </li>
       <li>
@@ -395,6 +406,7 @@
     <div class="contact-cta"><a class="btn btn-primary" href="contact.html" data-i18n="contact.cta">M'envoyer un message</a></div>
     <ul class="contact-links">
       <li><a href="project-management.html" data-i18n="nav.pm">Gestion de projet</a></li>
+      <li><a href="game-design.html" data-i18n="nav.gd">Game design</a></li>
       <li><a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
       <li><a href="https://hikalight.itch.io/" target="_blank" rel="noopener">itch.io ↗</a></li>
       <li><a href="https://www.youtube.com/@IamHika" target="_blank" rel="noopener">YouTube ↗</a></li>

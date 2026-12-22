@@ -54,4 +54,22 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/project-management.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/project-management.html"/>
   </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/game-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/game-design.html"/>
+  </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/ja/game-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/game-design.html"/>
+  </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/fr/game-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/game-design.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/game-design.html"/>
+  </url>
 </urlset>

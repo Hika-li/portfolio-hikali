@@ -6,6 +6,7 @@ language is real HTML that search engines can index (no client-side swap).
 
 Usage: python3 src/build.py
 """
+import hashlib
 import html
 import json
 import re
@@ -17,9 +18,9 @@ OUT = ROOT / "docs"
 SITE = "https://www.sabri-mohamadi.fr"
 LANGS = {"en": "", "ja": "ja/", "fr": "fr/"}
 LABELS = {"en": "EN", "ja": "日本語", "fr": "FR"}
-PAGES = {"index.html": "", "contact.html": "contact.html", "project-management.html": "project-management.html"}
+PAGES = {"index.html": "", "contact.html": "contact.html", "project-management.html": "project-management.html", "game-design.html": "game-design.html"}
 # which title/description pair of i18n.json "meta" each page uses
-META = {"index.html": "", "contact.html": "c", "project-management.html": "p"}
+META = {"index.html": "", "contact.html": "c", "project-management.html": "p", "game-design.html": "g"}
 
 data = json.loads((SRC / "i18n.json").read_text(encoding="utf-8"))
 
@@ -79,6 +80,9 @@ def render(page, lang):
         .replace("{{HREFLANG}}", hreflang)
         .replace("{{LANGLINKS}}", langlinks)
     )
+    # version in the URL, so a new style sheet is never served from an old cache
+    css = hashlib.md5((OUT / "style.css").read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
+    s = s.replace('style.css"', f'style.css?v={css}"')
     s = s.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     s = relink(s, "../" if LANGS[lang] else "")
     assert "{{" not in s, f"unfilled placeholder in {lang}/{page}"

@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 <meta name="theme-color" content="#0b1430">
 <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=546abb07">
 </head>
 <body data-page="pm">
 <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -34,6 +34,7 @@
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav class="nav-links" id="site-nav" aria-label="Sections">
     <a href="index.html#shipped" data-i18n="nav.shipped">Shipped</a>
+    <a href="index.html#craft" data-i18n="nav.skills">Skills</a>
     <a href="index.html#career" data-i18n="nav.career">Career</a>
     <a href="index.html#projects" data-i18n="nav.projects">Projects</a>
     <a href="index.html#hikali">Hikali</a>
@@ -63,8 +64,21 @@
       <div><dt>3</dt><dd data-i18n="pm.n1">projects in parallel</dd></div>
       <div><dt>4</dt><dd data-i18n="pm.n2">external studios</dd></div>
       <div><dt data-i18n="pm.n3v">40</dt><dd data-i18n="pm.n3">people on one schedule</dd></div>
-      <div><dt data-i18n="pm.n4v">1</dt><dd data-i18n="pm.n4">working day saved every week</dd></div>
+      <div><dt data-i18n="pm.n4v">5</dt><dd data-i18n="pm.n4">internal teams kept aligned</dd></div>
     </dl>
+  </section>
+
+  <section class="pm-block">
+    <h2 data-i18n="can.title">What I can take on</h2>
+    <p class="pm-sub" data-i18n="pm.can.sub">Skills that work in games and in other industries.</p>
+    <div class="cans">
+      <article><h3 data-i18n="pm.k1.t">Planning</h3><p data-i18n="pm.k1">Milestones, deliveries and dependencies in one schedule that every team can read.</p><p class="can-w" data-i18n="pm.k1.w">Six projects and forty people, Nightmare Games</p></article>
+      <article><h3 data-i18n="pm.k2.t">External partners</h3><p data-i18n="pm.k2">Daily contact with studios and vendors, from the brief to the review of what they deliver.</p><p class="can-w" data-i18n="pm.k2.w">Four external studios, Bandai Namco</p></article>
+      <article><h3 data-i18n="pm.k3.t">Scope and priorities</h3><p data-i18n="pm.k3">Risks raised early, and clear choices when time or budget is short.</p><p class="can-w" data-i18n="pm.k3.w">One scope across three games, Bandai Namco</p></article>
+      <article><h3 data-i18n="pm.k4.t">Reporting</h3><p data-i18n="pm.k4">Progress and decisions explained simply to people who don't follow the project every day.</p><p class="can-w" data-i18n="pm.k4.w">Stakeholders, IP holder and colleagues from Japan</p></article>
+      <article><h3 data-i18n="pm.k5.t">Tools and automation</h3><p data-i18n="pm.k5">Tracking set up in Jira, Confluence, Notion or SharePoint, and repetitive work automated.</p><p class="can-w" data-i18n="pm.k5.w">Bandai Namco and Inov'Xper</p></article>
+      <article><h3 data-i18n="pm.k6.t">Training</h3><p data-i18n="pm.k6">Teams coached and trained until they run their tools and projects on their own.</p><p class="can-w" data-i18n="pm.k6.w">Inov'Xper, Nightmare Games, Ynov Campus</p></article>
+    </div>
   </section>
 
   <section class="pm-cases">
@@ -88,9 +102,9 @@
           <p class="case-where" data-i18n="pm.c1.w">Bandai Namco Entertainment Europe<br>2023–2025</p>
         </div>
         <dl class="case-body">
-          <div><dt data-i18n="pm.l1">Situation</dt><dd data-i18n="pm.c2.a">The weekly progress report took a full day to prepare.</dd></div>
+          <div><dt data-i18n="pm.l1">Situation</dt><dd data-i18n="pm.c2.a">Weekly reporting took a lot of manual work.</dd></div>
           <div><dt data-i18n="pm.l2">My part</dt><dd data-i18n="pm.c2.b">I rebuilt project tracking in Jira, Confluence and SharePoint, and automated the report.</dd></div>
-          <div class="case-res"><dt data-i18n="pm.l3">Result</dt><dd data-i18n="pm.c2.c">A full working day saved every week.</dd></div>
+          <div class="case-res"><dt data-i18n="pm.l3">Result</dt><dd data-i18n="pm.c2.c">Less manual work for the team.</dd></div>
         </dl>
       </article>
       <article class="case">
@@ -129,9 +143,17 @@
     </div>
   </section>
 
-  <section class="pm-facts">
-    <div><h2 data-i18n="pm.tools.t">Tools</h2>
-      <ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li><li>Microsoft 365</li><li>Power Automate</li><li>Agile</li><li>Git</li></ul></div>
+  <section class="pm-block">
+    <h2 data-i18n="tb.title">Tools and methods</h2>
+    <div class="toolbox">
+      <div class="tb-row"><h4 data-i18n="tb.pm">Project tracking</h4><ul class="pills pills-red"><li>Jira</li><li>Confluence</li><li>Notion</li><li>SharePoint</li><li>Teams</li></ul><p data-i18n="tb.pm.w">Used at Bandai Namco and with indie teams.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.auto">Automation &amp; office</h4><ul class="pills pills-grey"><li>Power Automate</li><li>Microsoft 365</li><li>SharePoint</li></ul><p data-i18n="tb.auto.w">Used at Inov'Xper to automate clients' processes and train their teams.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.met">Methods</h4><ul class="pills pills-grey"><li data-i18n="tb.m1">Agile</li><li data-i18n="tb.m2">Milestone planning</li><li data-i18n="tb.m3">Risk tracking</li><li data-i18n="tb.m4">Prioritised backlog</li><li data-i18n="tb.m5">Playtests</li><li data-i18n="tb.m6">Accessibility audits</li></ul><p data-i18n="tb.met.w">Applied in production, in freelance work and in my classes.</p></div>
+      <div class="tb-row"><h4 data-i18n="tb.code">Code &amp; versioning</h4><ul class="pills pills-blue"><li>C#</li><li>C++</li><li>C</li><li>.NET</li><li>Git</li><li>Perforce</li></ul><p data-i18n="tb.code.w">I trained as a programmer and worked as a developer.</p></div>
+    </div>
+  </section>
+
+  <section class="pm-facts pm-facts-2">
     <div><h2 data-i18n="pm.edu.t">Degree</h2><p data-i18n="pm.edu"><b>Bachelor (Licence Pro), Project Management &amp; Interactive 3D</b><br>Université Clermont Auvergne, France</p></div>
     <div><h2 data-i18n="pm.lang.t">Languages</h2><p data-i18n="pm.lang">French, native. English, C1, my working language. Japanese, conversational (around B1); reading and writing in progress.</p></div>
   </section>
@@ -139,6 +161,7 @@
   <div class="cta pm-end">
     <a class="btn btn-primary" href="contact.html" data-i18n="contact.cta">Send me a message</a>
     <a class="btn" href="index.html" data-i18n="pm.full">See the full portfolio</a>
+    <a class="btn btn-ghost" href="game-design.html" data-i18n="craft.d.go">See my game design profile</a>
   </div>
 </main>
 
