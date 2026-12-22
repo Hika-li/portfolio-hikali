@@ -24,10 +24,10 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body data-page="contact">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="a11y.skip">Aller au contenu</a>
 
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="Sabri Mohamadi, home">
+  <a class="brand" href="index.html" aria-label="Sabri Mohamadi, accueil">
     <img src="../assets/brand/hikalith-mark-40.png" srcset="../assets/brand/hikalith-mark-40.png 1x, ../assets/brand/hikalith-mark-80.png 2x, ../assets/brand/hikalith-mark-120.png 3x" alt="" width="40" height="40">
     <span>Sabri Mohamadi</span>
   </a>
@@ -40,14 +40,14 @@
     <a href="index.html#japan" data-i18n="nav.japan">Japon</a>
     <a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
   </nav>
-  <nav class="lang" aria-label="Language"><a href="/contact.html" hreflang="en" lang="en">EN</a><a href="/ja/contact.html" hreflang="ja" lang="ja">日本語</a><a href="/fr/contact.html" hreflang="fr" lang="fr" aria-current="true">FR</a></nav>
+  <nav class="lang" aria-label="Langue"><a href="/contact.html" hreflang="en" lang="en">EN</a><a href="/ja/contact.html" hreflang="ja" lang="ja">日本語</a><a href="/fr/contact.html" hreflang="fr" lang="fr" aria-current="true">FR</a></nav>
 </header>
 
 <main class="page-contact" id="main">
   <div>
-    <p class="eyebrow eyebrow-status"><span class="dot"></span><span data-i18n="hero.eyebrow">Ouvert aux postes en Production et en Game Design au Japon</span></p>
+    <p class="eyebrow eyebrow-status"><span class="dot"></span><span data-i18n="hero.eyebrow">Ouvert aux postes en Production, gestion de projet et Game Design au Japon</span></p>
     <h1 data-i18n="cp.title">Contact</h1>
-    <p class="intro" data-i18n="cp.intro">Un poste à pourvoir, une mission freelance, une collab YouTube avec I am Hika ou simplement une question ? Écrivez-moi. Je réponds vite, en français, en anglais ou en japonais.</p>
+    <p class="intro" data-i18n="cp.intro">Un poste à pourvoir, une mission freelance, une collab YouTube avec I am Hika ou simplement une question ? Écrivez-moi. Je réponds vite, en français ou en anglais, et en japonais simple.</p>
     <ul class="direct">
       <li><a href="mailto:sabri.mohamadi@outlook.fr">sabri.mohamadi@outlook.fr</a></li>
       <li><a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -82,6 +82,7 @@
     </div>
     <div class="field"><label for="f-msg" data-i18n="cp.message">Message</label><textarea id="f-msg" name="message" required></textarea></div>
     <button class="btn btn-primary" type="submit" data-i18n="cp.send">Envoyer</button>
+    <p class="form-note" data-i18n="cp.privacy">Votre message m'arrive par e-mail via FormSubmit. Vos coordonnées servent uniquement à vous répondre.</p>
     <p class="form-status" role="status" aria-live="polite"></p>
   </form>
 </main>

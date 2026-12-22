@@ -24,15 +24,15 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body data-page="contact">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="a11y.skip">本文へスキップ</a>
 
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="Sabri Mohamadi, home">
+  <a class="brand" href="index.html" aria-label="サブリ・モハマディ、トップへ">
     <img src="../assets/brand/hikalith-mark-40.png" srcset="../assets/brand/hikalith-mark-40.png 1x, ../assets/brand/hikalith-mark-80.png 2x, ../assets/brand/hikalith-mark-120.png 3x" alt="" width="40" height="40">
     <span>Sabri Mohamadi</span>
   </a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
-  <nav class="nav-links" id="site-nav" aria-label="Sections">
+  <nav class="nav-links" id="site-nav" aria-label="セクション">
     <a href="index.html#shipped" data-i18n="nav.shipped">リリース作品</a>
     <a href="index.html#career" data-i18n="nav.career">経歴</a>
     <a href="index.html#projects" data-i18n="nav.projects">プロジェクト</a>
@@ -40,14 +40,14 @@
     <a href="index.html#japan" data-i18n="nav.japan">日本</a>
     <a href="contact.html" aria-current="page" data-i18n="nav.contact">お問い合わせ</a>
   </nav>
-  <nav class="lang" aria-label="Language"><a href="/contact.html" hreflang="en" lang="en">EN</a><a href="/ja/contact.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/fr/contact.html" hreflang="fr" lang="fr">FR</a></nav>
+  <nav class="lang" aria-label="言語"><a href="/contact.html" hreflang="en" lang="en">EN</a><a href="/ja/contact.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/fr/contact.html" hreflang="fr" lang="fr">FR</a></nav>
 </header>
 
 <main class="page-contact" id="main">
   <div>
-    <p class="eyebrow eyebrow-status"><span class="dot"></span><span data-i18n="hero.eyebrow">日本国内でのプロデューサー／アシスタントプロデューサー職、ゲームプランナー職を希望</span></p>
+    <p class="eyebrow eyebrow-status"><span class="dot"></span><span data-i18n="hero.eyebrow">日本国内でのプロデューサー・プロジェクトマネージャー・ゲームプランナー職を希望</span></p>
     <h1 data-i18n="cp.title">お問い合わせ</h1>
-    <p class="intro" data-i18n="cp.intro">求人のご案内、フリーランスのご依頼、「I am Hika」とのYouTubeコラボ、その他ご質問など、お気軽にご連絡ください。日本語・英語・フランス語で対応いたします。</p>
+    <p class="intro" data-i18n="cp.intro">求人のご案内、フリーランスのご依頼、「I am Hika」とのYouTubeコラボ、その他ご質問など、お気軽にご連絡ください。英語・フランス語、または簡単な日本語で返信いたします。</p>
     <ul class="direct">
       <li><a href="mailto:sabri.mohamadi@outlook.fr">sabri.mohamadi@outlook.fr</a></li>
       <li><a href="https://www.linkedin.com/in/sabri-mohamadi-4910741a1/" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -82,6 +82,7 @@
     </div>
     <div class="field"><label for="f-msg" data-i18n="cp.message">メッセージ</label><textarea id="f-msg" name="message" required></textarea></div>
     <button class="btn btn-primary" type="submit" data-i18n="cp.send">送信する</button>
+    <p class="form-note" data-i18n="cp.privacy">送信内容はFormSubmitを経由してメールで届きます。ご連絡先は返信以外の目的には使用しません。</p>
     <p class="form-status" role="status" aria-live="polite"></p>
   </form>
 </main>

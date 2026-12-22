@@ -7,19 +7,19 @@
 <style>
 @font-face { font-family: "Nunito"; src: url(fonts/nunito-latin-wght-normal.woff2) format("woff2-variations"); font-weight: 200 1000; }
 @font-face { font-family: "Baloo 2"; src: url(fonts/baloo-2-latin-wght-normal.woff2) format("woff2-variations"); font-weight: 400 800; }
-@page { size: A4; margin: 8mm 13mm 6mm; }
+@page { size: A4; margin: 10mm 14mm 9mm; }
 :root { --ink: #1a1a1a; --muted: #555; --line: #c8c8c8; --red: #1f3a6e; --bg: #f2f2f2; --gem: #1f3a6e; }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: #fff; }
-body { font-family: "Zen Kaku Gothic New", sans-serif; color: var(--ink); font-size: 8pt; line-height: 1.48; }
+body { font-family: "Zen Kaku Gothic New", sans-serif; color: var(--ink); font-size: 8.6pt; line-height: 1.46; }
 h1 { margin: 0; font-size: 17pt; color: #1a1a1a; font-weight: 700; letter-spacing: .4em; text-align: center; }
 .top { display: flex; justify-content: space-between; align-items: flex-end; margin: 4mm 0 3mm; padding-bottom: 2mm; border-bottom: .5mm solid #1a1a1a; }
 .who { font-size: 11pt; font-weight: 700; }
 .who span { font-family: "Nunito"; font-weight: 600; font-size: 9pt; color: var(--muted); margin-left: 2mm; }
 .date { font-size: 8.5pt; color: var(--muted); text-align: right; }
-.facts { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0 8mm; font-size: 8.3pt; margin-bottom: 3.5mm; }
+.facts { display: grid; grid-template-columns: auto auto; justify-content: start; gap: .4mm 10mm; font-size: 8.8pt; margin-bottom: 3.5mm; }
 .facts b { color: var(--gem); font-weight: 700; margin-right: 1.5mm; }
-h2 { font-size: 9.6pt; font-weight: 700; margin: 2.3mm 0 1.2mm; padding: .9mm 0 .9mm 3mm; border-left: 1.4mm solid var(--red); background: var(--bg); break-after: avoid; }
+h2 { font-size: 9.6pt; font-weight: 700; margin: 2.8mm 0 1.4mm; padding: .9mm 0 .9mm 3mm; border-left: 1.4mm solid var(--red); background: var(--bg); break-after: avoid; }
 p { margin: 0 0 2mm; }
 table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; break-inside: avoid; }
 th, td { border: .25mm solid var(--line); padding: .9mm 2.2mm; vertical-align: top; text-align: left; }
@@ -27,13 +27,13 @@ th { background: var(--bg); font-weight: 700; font-size: 8.4pt; }
 .co { margin-bottom: 2.2mm; }
 .co-head, .co-meta { break-after: avoid; }
 li { break-inside: avoid; }
-.co-head { display: flex; justify-content: space-between; gap: 4mm; background: #eef1f7; color: #16213d; border: .25mm solid #c9d1e3; padding: 1.2mm 3mm; font-weight: 700; }
+.co-head { display: flex; justify-content: space-between; gap: 4mm; background: #eef1f7; color: #16213d; border: .25mm solid #c9d1e3; padding: .8mm 3mm; font-weight: 700; }
 .co-head .loc { font-weight: 500; font-size: 8pt; opacity: .75; white-space: nowrap; }
-.co-meta { font-size: 8.2pt; color: var(--muted); padding: 1.2mm 3mm; border: .25mm solid var(--line); border-top: 0; }
-.co-body { border: .25mm solid var(--line); border-top: 0; padding: 2mm 3mm 1mm; }
-.co-body h3 { margin: 0 0 .6mm; font-size: 8.8pt; color: var(--red); }
-ul { margin: 0 0 1.4mm; padding-left: 4.5mm; }
-li { margin: .4mm 0; }
+.co-meta { font-size: 8.4pt; color: var(--muted); padding: .7mm 3mm; border: .25mm solid var(--line); border-top: 0; }
+.co-body { border: .25mm solid var(--line); border-top: 0; padding: 1.2mm 3mm .4mm; }
+.co-body h3 { break-after: avoid; margin: 0 0 .4mm; font-size: 8.8pt; color: var(--red); }
+ul { margin: 0 0 .9mm; padding-left: 4.5mm; }
+li { margin: .15mm 0; }
 .titles td:nth-child(1) { font-weight: 700; }
 .titles td:nth-child(4) { white-space: nowrap; }
 .en { font-family: "Nunito", "Zen Kaku Gothic New"; }
@@ -46,15 +46,15 @@ li { margin: .4mm 0; }
 <h1>職務経歴書</h1>
 <div class="top">
   <div class="who">サブリ・モハマディ<span>Sabri MOHAMADI</span></div>
-  <div class="date">2026年10月19日現在</div>
+  <div class="date">2026年12月23日現在</div>
 </div>
 <div class="facts">
   <div><b>現住所</b>東京都中野区</div>
-  <div><b>入社可能日</b>即日入社可</div>
-  <div><b>勤務地</b>東京（リモート勤務・国内転居可）</div>
+  <div><b>入社可能日</b>即日可</div>
+  <div><b>勤務地</b>日本国内（東京在住、転居可）</div>
   <div><b>希望職種</b>プロデューサー／アシスタントプロデューサー、ゲームプランナー</div>
   <div><b>連絡先</b><span class="en">sabri.mohamadi@outlook.fr</span></div>
-  <div><b>ポートフォリオ</b><span class="en">www.sabri-mohamadi.fr</span></div>
+  <div><b>ポートフォリオ</b><span class="en">www.sabri-mohamadi.fr/ja/</span></div>
 </div>
 
 <h2>職務要約</h2>
@@ -67,18 +67,17 @@ li { margin: .4mm 0; }
   <tr><td>『リトルナイトメア VR <span class="en">Altered Echoes</span>』</td><td class="en">PS VR2 / Meta Quest 2・3・3S / SteamVR</td><td class="en">Iconik</td><td>2026年4月24日</td></tr>
   <tr><td>『リトルナイトメア』モバイル版</td><td class="en">iOS / Android</td><td class="en">Playdigious</td><td>2023年12月12日</td></tr>
 </table>
-<p style="font-size:7.8pt;color:var(--muted)">※『リトルナイトメア』シリーズ累計販売本数2,000万本突破（2025年6月、バンダイナムコ発表）。<br>※受賞歴：『リトルナイトメア3』gamescom award 2024（3部門）、『リトルナイトメア VR』Horror Game Awards 2026 ベストVR部門受賞・The Game Awards 2026 ノミネート・Venice Immersive 2026 正式出品、モバイル版 Pocket Gamer Awards 2024。</p>
+<p style="font-size:8.4pt;color:var(--muted)">※『リトルナイトメア VR <span class="en">Altered Echoes</span>』は <span class="en">The Game Awards 2026</span> にて <span class="en">Best VR/AR Game</span> を、<span class="en">Horror Game Awards 2026</span> にて <span class="en">Best VR Horror Game</span> を受賞。『リトルナイトメア』シリーズ累計販売本数2,000万本突破（2025年6月、バンダイナムコ発表）。</p>
 
 <h2>職務経歴</h2>
 
 <div class="co">
   <div class="co-head"><div>2025年1月〜現在　フリーランス（屋号：<span class="en">Hikalith</span>）</div><span class="loc">リヨン・東京</span></div>
-  <div class="co-meta">職種：プロデューサー／ゲームデザイナー　業務：制作支援、ゲームデザイン支援、アクセシビリティ診断</div>
+  <div class="co-meta">職種：プロデューサー／ゲームデザイナー</div>
   <div class="co-body">
     <ul>
-      <li>インディーのクリエイター、コレクティブ、小規模スタジオの制作支援（所属するインディー開発者コミュニティ経由の依頼が中心）</li>
-      <li>制作体制と進行管理ツール（Jira、Notion、SharePoint、Teams）の整備</li>
-      <li>プレイテストの実施、ゲームプレイのレビュー、アクセシビリティ診断</li>
+      <li>インディーのクリエイター、コレクティブ、小規模スタジオの制作支援</li>
+      <li>制作体制と進行管理ツール（Jira、Notion、SharePoint、Teams）の整備、プレイテスト、ゲームプレイのレビュー、アクセシビリティ診断</li>
       <li>インディークリエイター集団「<span class="en">Hiqub</span>」にて、プロデューサー兼事業開発としてゲームプレイのレビュー、制作面での助言、人脈の紹介を担当</li>
     </ul>
   </div>
@@ -96,7 +95,7 @@ li { margin: .4mm 0; }
 
 <div class="co">
   <div class="co-head"><div>2023年7月〜2025年7月　バンダイナムコエンターテインメント ヨーロッパ</div><span class="loc">フランス・リヨン</span></div>
-  <div class="co-meta">職種：グローバル アソシエイトプロデューサー（パブリッシャー側）　担当：『リトルナイトメア』シリーズ（グローバル戦略を担うコアチーム）</div>
+  <div class="co-meta">職種：グローバル アソシエイトプロデューサー（パブリッシャー側）　担当：『リトルナイトメア』シリーズ</div>
   <div class="co-body">
     <h3>業務内容</h3>
     <ul>
@@ -135,20 +134,13 @@ li { margin: .4mm 0; }
   </ul></div>
 </div>
 
-<h2>活かせる経験・知識・スキル</h2>
+<h2>活かせる経験・知識・スキル、語学</h2>
 <table class="skills">
   <tr><td>プロダクション</td><td>外部開発会社の進行管理、マイルストーン計画、進捗・リスク管理、スコープ管理、多部門との連携・調整、レポーティング、アジャイル</td></tr>
   <tr><td>ゲームデザイン</td><td>プロトタイピング、メカニクス設計、ゲームフィール、ゲームプレイのレビュー、アクセシビリティ</td></tr>
   <tr><td>技術</td><td class="en">Unity（C#）、Unreal Engine（Blueprint）、C++、C、.NET</td></tr>
   <tr><td>ツール・自動化</td><td>Jira、Confluence、Notion、Perforce、Git、Photoshop（基礎）、Microsoft 365・Power Automateによる業務自動化</td></tr>
-  <tr><td>プラットフォーム</td><td class="en">PS5、PS4、Xbox Series X|S、Xbox One、Nintendo Switch、Switch 2、PC、iOS、Android、PS VR2、Meta Quest、SteamVR</td></tr>
-</table>
-
-<h2>語学</h2>
-<table class="skills">
-  <tr><td>フランス語</td><td>ネイティブ</td></tr>
-  <tr><td>英語</td><td>ビジネスレベル（CEFR C1）。業務言語として使用</td></tr>
-  <tr><td>日本語</td><td>日常会話レベル。会話の大半を理解でき、会話はCEFR B1程度。読み書きは授業を受けながら学習中</td></tr>
+  <tr><td>語学</td><td>フランス語：ネイティブ。英語：ビジネスレベル（CEFR C1）、業務言語として使用。日本語：日常会話レベル（CEFR B1程度）、会話の大半を理解。読み書きは授業を受けながら学習中</td></tr>
 </table>
 
 <h2>学歴</h2>

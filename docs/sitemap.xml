@@ -36,4 +36,22 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/contact.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/contact.html"/>
   </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/project-management.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/project-management.html"/>
+  </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/ja/project-management.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/project-management.html"/>
+  </url>
+  <url>
+    <loc>https://www.sabri-mohamadi.fr/fr/project-management.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sabri-mohamadi.fr/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.sabri-mohamadi.fr/ja/project-management.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.sabri-mohamadi.fr/fr/project-management.html"/>
+  </url>
 </urlset>

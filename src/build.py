@@ -17,7 +17,9 @@ OUT = ROOT / "docs"
 SITE = "https://www.sabri-mohamadi.fr"
 LANGS = {"en": "", "ja": "ja/", "fr": "fr/"}
 LABELS = {"en": "EN", "ja": "日本語", "fr": "FR"}
-PAGES = {"index.html": "", "contact.html": "contact.html"}
+PAGES = {"index.html": "", "contact.html": "contact.html", "project-management.html": "project-management.html"}
+# which title/description pair of i18n.json "meta" each page uses
+META = {"index.html": "", "contact.html": "c", "project-management.html": "p"}
 
 data = json.loads((SRC / "i18n.json").read_text(encoding="utf-8"))
 
@@ -35,7 +37,7 @@ def relink(s, prefix):
         attr, url = m.group(1), m.group(2)
         if re.match(r"(https?:|mailto:|#|/|data:)", url):
             return m.group(0)
-        if url.startswith(("index.html", "contact.html")):
+        if url.startswith(tuple(PAGES)):
             return m.group(0)
         return f'{attr}="{prefix}{url}"'
 
@@ -59,7 +61,7 @@ def render(page, lang):
     )
     s = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: html.escape(t[m.group(1)], quote=True), s)
 
-    is_contact = page == "contact.html"
+    kind = META[page]
     hreflang = "\n".join(
         f'<link rel="alternate" hreflang="{l}" href="{page_url(l, page)}">' for l in LANGS
     ) + f'\n<link rel="alternate" hreflang="x-default" href="{page_url("en", page)}">'
@@ -70,8 +72,8 @@ def render(page, lang):
         for l in LANGS
     )
     s = (
-        s.replace("{{TITLE}}", html.escape(meta["ctitle"] if is_contact else meta["title"], quote=True))
-        .replace("{{DESC}}", html.escape(meta["cdesc"] if is_contact else meta["desc"], quote=True))
+        s.replace("{{TITLE}}", html.escape(meta[kind + "title"], quote=True))
+        .replace("{{DESC}}", html.escape(meta[kind + "desc"], quote=True))
         .replace("{{URL}}", page_url(lang, page))
         .replace("{{LOCALE}}", meta["locale"])
         .replace("{{HREFLANG}}", hreflang)
